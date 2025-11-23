@@ -1,6 +1,6 @@
 Desarrollar este proyecto significó una oportunidad para aplicar varios de los conocimientos teóricos vistos durante el curso en un caso que podría presentarse en la vida real. Esta sección busca resumir algunos de estos conceptos.
 
-Con respecto a los grafos dirigidos, el árbol genealógico implementó un grafo dirigido para representar relaciones familiares (la de padre-hijo son unidireccionales, mientras que las de cónyuges son bidireccionales). Asimismo, cada persona ingresada al árbol mantiene referencias hacia sus familiares mediante listas de adyacencia. Por otra parte, se utilizó el algoritmo de Dijkstra para calcular las distancias entre los familiares, lo que reforzó el entendimiento de este algoritmo aplicado en grafos.
+Con respecto a los grafos dirigidos, el árbol genealógico implementó un grafo dirigido para representar relaciones familiares (la de padre-hijo son unidireccionales, mientras que las de cónyuges son bidireccionales). Asimismo, cada persona ingresada al árbol mantiene referencias hacia sus familiares mediante listas de adyacencia.
 
 Con la programación orientada a objetos (POO) se utilizó el encapsulamiento en la clase Persona a la hora de obtener diversos datos sobre cada una de las personas.
 
