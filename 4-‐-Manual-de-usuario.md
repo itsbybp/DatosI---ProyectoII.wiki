@@ -50,16 +50,10 @@ Permite registrar un nuevo miembro en el árbol genealógico.
 **Formulario de Registro:**
 Se abrirá el formulario donde debe ingresar la información personal.
 
-![Formulario de Registro Vacio](imagenes/imagen5.png)
-
 **Detalles del llenado:**
 * **Fechas:** Use el selector de fechas (no puede ser posterior a hoy).
-  
-  ![Selector de Fecha](imagenes/imagen6.png)
 
 * **Fotografía:** Seleccione una imagen del equipo (formatos JPG, PNG, etc.).
-  
-  ![Selección de Fotografía](imagenes/imagen7.png)
 
 * **Ubicación:** Haga clic en el mapa para capturar las coordenadas automáticamente.
   
