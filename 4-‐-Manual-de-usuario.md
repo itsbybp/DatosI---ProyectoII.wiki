@@ -55,11 +55,11 @@ Se abrirá el formulario donde debe ingresar la información personal.
 **Detalles del llenado:**
 * **Fechas:** Use el selector de fechas (no puede ser posterior a hoy).
   
-  [[imagenes/imagen6.png|Selector de Fecha]]
+  [[imagenes/Imagen6.png|Selector de Fecha]]
 
 * **Fotografía:** Seleccione una imagen del equipo (formatos JPG, PNG, etc.).
   
-  [[imagenes/imagen7.png|Selección de Fotografía]]
+  [[imagenes/Imagen7.png|Selección de Fotografía]]
 
 * **Ubicación:** Haga clic en el mapa para capturar las coordenadas automáticamente.
   
