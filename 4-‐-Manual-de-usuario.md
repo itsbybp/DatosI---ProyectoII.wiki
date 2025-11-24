@@ -11,12 +11,12 @@
 ## 1. INTERFAZ PRINCIPAL
 
 ### 1.1 Componentes de la Pantalla Principal
-[[imagenes/imagen1.png]]
+[[https://github.com/user-attachments/assets/e9f504fa-66d1-4f18-9d05-6c8f2ac8815b]]
 
 La interfaz principal se divide en dos secciones:
 
 **Panel Lateral Izquierdo (Control)**
-[[imagenes/imagen2.png]]
+[[https://github.com/user-attachments/assets/00cd4376-7fe1-4fff-8d3e-da9d5dc5c388]]
 
 Este panel contiene los botones principales de navegación:
 
@@ -41,7 +41,7 @@ Este panel contiene los botones principales de navegación:
 
 **Panel Central (Mapa Interactivo)**
 
-[[imagenes/imagen3.png]]
+[[https://github.com/user-attachments/assets/b2b0b4c1-6477-4652-935a-c0bf5952c58e]]
 
 El mapa muestra:
 - Fotografías circulares de cada miembro familiar
@@ -67,7 +67,7 @@ El mapa muestra:
 
 ### 6.1 AGREGAR PERSONA
 
-[[imagenes/imagen4.png]]
+[[https://github.com/user-attachments/assets/dcb608df-36ff-40e1-9e84-f4700aa90e8e]]
 
 Esta función permite registrar un nuevo miembro en el árbol genealógico.
 
@@ -78,7 +78,7 @@ Esta función permite registrar un nuevo miembro en el árbol genealógico.
 
 #### 6.1.2 Formulario de Registro
 
-[[imagenes/Imagen5.png]]
+[[https://github.com/user-attachments/assets/04496d04-8b6d-45f9-b91a-7c64647746f6]]
 
 El formulario contiene las siguientes secciones:
 
@@ -109,13 +109,13 @@ El formulario contiene las siguientes secciones:
 
 6. **Fecha de Nacimiento**
 
-[[imagenes/Imagen6.png]]
+[[https://github.com/user-attachments/assets/08b3fa1f-9498-4d79-b0be-57da934b6b11]]
 
    - Use el selector de fechas
    - No puede ser posterior a hoy
 
 **Fotografía**
-[[imagenes/Imagen7.png]]
+[[https://github.com/user-attachments/assets/c45e2064-0bc4-47ca-b35f-e7a5d6adce7e]]
 
 7. **Foto***
    - Haga clic en "Seleccionar Foto"
@@ -124,7 +124,7 @@ El formulario contiene las siguientes secciones:
    - La foto se guardará en la carpeta "Images"
 
 **Ubicación Geográfica**
-[[imagenes/imagen8.png]]
+[[https://github.com/user-attachments/assets/f3be4c76-784e-4168-8a0f-25b1ab367b2f]]
 
 8. **Dirección***
    - Ingrese la dirección completa
@@ -148,7 +148,7 @@ Haga clic sobre el mapa para seleccionar ubicación
 
 **Relaciones Familiares**
 
-[[imagenes/imagen9.png]]
+[[https://github.com/user-attachments/assets/7d3752e1-ac70-44d0-a439-cc4d4d39e5cd]]
 
 **Padre/Madre 1**
 - Seleccione el primer padre de la lista
@@ -173,11 +173,11 @@ El sistema verifica automáticamente:
 
 **Ejemplo:**
 
-[[imagenes/imagen10.png]]
+[[https://github.com/user-attachments/assets/e023bdfc-b153-4c8d-a9d6-11bfbed30b2b]]
 
 #### 6.1.4 Guardar el Registro
 
-[[imagenes/imagen11.png]]
+[[https://github.com/user-attachments/assets/57066a50-cb4d-4c9a-b1f2-919e0bc65303]]
 
 **Botón "Guardar"** (Azul)
 - Valida todos los datos
@@ -190,7 +190,7 @@ El sistema verifica automáticamente:
 - Descarta todos los cambios
 - Cierra el formulario sin guardar
 
-[[imagenes/imagen12.png]]
+[[https://github.com/user-attachments/assets/dd467c94-1673-44a4-a04a-177c9542111c]]
 
 ---
 
@@ -200,20 +200,20 @@ Esta función muestra una representación visual del árbol familiar con todas l
 
 #### 6.2.1 Acceso al Árbol
 
-[[imagenes/imagen13.png]]
+[[https://github.com/user-attachments/assets/eac19229-de80-43f9-a0c4-9afa576d8c20]]
 
 1. Haga clic en **"🌳 Ver Árbol Familiar"** en el panel lateral
 2. Se abrirá una nueva ventana con el árbol completo
 
 #### 6.2.2 Componentes del Árbol
 
-[[imagenes/imagen14.png]]
+[[https://github.com/user-attachments/assets/2a219dc9-a065-409e-82fd-d31f458029d0]]
 
 El árbol genealógico muestra:
 
 **Elementos Visuales**
 
-[[imagenes/imagen15.png]]
+[[https://github.com/user-attachments/assets/21e38def-21e7-4bd0-8349-7e89e24a3615]]
 
 1. **Burbujas circulares**
    - Fotografía del miembro familiar
@@ -222,7 +222,7 @@ El árbol genealógico muestra:
 
 2. **Líneas de conexión**
 
-[[imagenes/imagen16.png]]
+[[https://github.com/user-attachments/assets/2fb62bcc-497d-479a-be1c-c9f9b54f7e5d]]
 
    - **Líneas grises**: Relación padre-hijo
    - **Líneas rojas**: Relación conyugal
@@ -244,7 +244,7 @@ El árbol genealógico muestra:
 
 **Selección de Persona**
 
-[[imagenes/imagen17.png]]
+[[https://github.com/user-attachments/assets/786d3e53-a971-41e7-8cfa-28fff2a07006]]
 
 Al hacer clic sobre una burbuja:
 
@@ -274,14 +274,14 @@ Esta función permite eliminar permanentemente a un miembro del árbol genealóg
 
 #### 6.3.1 Acceso a la Función
 
-[[imagenes/imagen18.png]]
+[[https://github.com/user-attachments/assets/053ca265-032d-4765-87bb-c8b038fc3023]]
 
 1. Haga clic en **"🗑️ Eliminar Persona"**
 2. Se abrirá el formulario de eliminación
 
 #### 6.3.2 Proceso de Eliminación
 
-[[imagenes/imagen19.png]]
+[[https://github.com/user-attachments/assets/52210255-618e-4a58-b76e-0815d24c551f]]
 
 **Paso 1: Seleccionar Persona**
 
@@ -294,7 +294,7 @@ Esta función permite eliminar permanentemente a un miembro del árbol genealóg
 
 **Paso 2: Revisar Información**
 
-[[imagenes/imagen20.png]]
+[[https://github.com/user-attachments/assets/69db3174-2d53-4d4e-99d1-755eba1702a6]]
 
 Una vez seleccionada, se muestra:
 - Nombre completo
@@ -349,14 +349,14 @@ Esta función permite registrar el fallecimiento de una persona viva en el siste
 
 #### 6.4.1 Acceso a la Función
 
-[[imagenes/imagen21.png]]
+[[https://github.com/user-attachments/assets/778f2978-4608-4415-a3a5-88bb2a5f7ad3]]
 
 1. Haga clic en **"💀 Marcar Fallecido"**
 2. Se abrirá el formulario correspondiente
 
 #### 6.4.2 Formulario de Registro de Defunción
 
-[[imagenes/imagen22.png]]
+[[https://github.com/user-attachments/assets/d7a16046-39e2-4dfc-a358-e0b395450b5d]]
 
 **Paso 1: Seleccionar Persona Viva**
 
@@ -411,14 +411,14 @@ Esta función calcula y muestra estadísticas geográficas entre los miembros fa
 
 #### 6.5.1 Acceso a las Estadísticas
 
-[[imagenes/imagen23.png]]
+[[https://github.com/user-attachments/assets/cd9b82e3-5eaf-4012-a80a-aeaddd0f705f]]
 
 1. Haga clic en **"📊 Estadísticas"**
 2. Se abrirá una ventana con los cálculos
 
 #### 6.5.2 Información Mostrada
 
-[[imagenes/imagen24.png]]
+[[https://github.com/user-attachments/assets/13dbcaaa-ca11-456f-87eb-30ed326acb99]]
 
 La ventana muestra tres secciones principales:
 
@@ -488,5 +488,5 @@ El mapa interactivo es la vista principal de la aplicación.
 ---
 
 ## FIN DEL MANUAL DE USUARIO
-
+ 
 *Última actualización: Noviembre 2025*
