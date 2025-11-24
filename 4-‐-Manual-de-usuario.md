@@ -1,4 +1,5 @@
 # MANUAL DE USUARIO
+
 ## Sistema de Gestión de Árbol Genealógico con Visualización Geográfica
 
 **Versión:** 1.0  
@@ -9,152 +10,490 @@
 
 ## 1. INTERFAZ PRINCIPAL
 
-La interfaz principal se divide en dos secciones: el Panel Lateral Izquierdo y el Panel Central.
+### 1.1 Componentes de la Pantalla Principal
 
-[[imagenes/imagen1.png|Pantalla Principal Completa]]
+[[imagenes/imagen1.png]]
 
-### 1.1 Panel Lateral Izquierdo (Control)
-Este panel contiene los botones principales de navegación.
+La interfaz principal se divide en dos secciones:
 
-[[imagenes/imagen2.png|Panel Lateral de Control]]
+**Panel Lateral Izquierdo (Control)**
 
-| Botón | Color | Función |
-| :--- | :--- | :--- |
-| **Agregar Persona** | Verde | Registrar un nuevo miembro familiar. |
-| **Eliminar Persona** | Rojo | Eliminar un miembro del árbol. |
-| **Marcar Fallecido** | Gris | Registrar el fallecimiento de una persona. |
-| **Ver Árbol Familiar** | Azul | Visualizar el árbol genealógico. |
-| **Estadísticas** | Morado | Ver estadísticas de distancias. |
+[[imagenes/imagen2.png]]
 
-También muestra el contador de miembros cargados.
+Este panel contiene los botones principales de navegación:
 
-### 1.2 Panel Central (Mapa Interactivo)
-El mapa muestra las ubicaciones geográficas y fotografías de cada miembro.
+1. **Agregar Persona** (Verde)
+   - Función: Registrar un nuevo miembro familiar
 
-[[imagenes/imagen3.png|Vista del Mapa Interactivo]]
+2. **Eliminar Persona** (Rojo)
+   - Función: Eliminar un miembro del árbol
 
-* **Visualización:** Fotografías circulares redimensionables con el zoom.
-* **Interacción:** Al hacer clic en una persona, se trazan líneas de distancia hacia los demás.
+3. **Marcar Fallecido** (Gris)
+   - Función: Registrar el fallecimiento de una persona
+
+4. **Ver Árbol Familiar** (Azul)
+   - Función: Visualizar el árbol genealógico
+
+5. **Estadísticas** (Morado)
+   - Función: Ver estadísticas de distancias
+
+**Información mostrada:**
+- Título: "ÁRBOL GENEALÓGICO"
+- Contador: "Cargados: X miembros"
+
+**Panel Central (Mapa Interactivo)**
+
+[[imagenes/imagen1.png]]
+
+El mapa muestra:
+- Fotografías circulares de cada miembro familiar
+- Ubicaciones geográficas precisas
+- Indicador visual de estado (vivo/fallecido)
+- Información emergente al hacer clic
+
+### 5.2 Interacciones con el Mapa
+
+**Zoom del Mapa:**
+- **Rueda del mouse**: Acercar/alejar
+- **Botones +/-**: Zoom manual
+- Las fotografías se redimensionan automáticamente según el nivel de zoom
+
+**Al hacer clic sobre una persona:**
+- Se trazan líneas hacia todos los demás miembros
+- Las líneas muestran la distancia en kilómetros
+- Un segundo clic oculta las líneas
+
+---
+
+## 6. FUNCIONALIDADES
+
+### 6.1 AGREGAR PERSONA
+
+Esta función permite registrar un nuevo miembro en el árbol genealógico.
+
+#### 6.1.1 Acceso a la Función
+
+[[imagenes/imagen3.png]]
+
+1. En la pantalla principal, haga clic en el botón **"➕ Agregar Persona"**
+2. Se abrirá el formulario de registro
+
+#### 6.1.2 Formulario de Registro
+
+[[imagenes/imagen4.png]]
+
+El formulario contiene las siguientes secciones:
+
+**Información Personal**
+
+**Campos obligatorios (*):**
+
+1. **Primer Nombre***
+   - Ingrese el primer nombre de la persona
+   - Ejemplo: "Juan"
+
+2. **Segundo Nombre**
+   - Campo opcional
+   - Ejemplo: "Carlos"
+
+3. **Primer Apellido***
+   - Ingrese el primer apellido
+   - Ejemplo: "Pérez"
+
+4. **Segundo Apellido***
+   - Ingrese el segundo apellido
+   - Ejemplo: "González"
+
+5. **Cédula***
+   - Número de identificación único
+   - Formato: Solo números
+   - Ejemplo: "2-0883-0234"
+
+6. **Fecha de Nacimiento**
+
+[[imagenes/imagen5.png]]
+
+- Use el selector de fechas
+- No puede ser posterior a hoy
+
+**Fotografía**
+
+[[imagenes/imagen6.png]]
+
+[[imagenes/imagen7.png]]
+
+[[imagenes/imagen8.png]]
+
+7. **Foto***
+   - Haga clic en "Seleccionar Foto"
+   - Seleccione una imagen del equipo
+   - Formatos aceptados: JPG, PNG, BMP, GIF
+   - La foto se guardará en la carpeta "Images"
+
+**Ubicación Geográfica**
+
+[[imagenes/imagen9.png]]
+
+8. **Dirección***
+   - Ingrese la dirección completa
+   - Ejemplo: "San José, Costa Rica"
+
+9. **Latitud***
+   - Coordenada latitud
+   - Se puede ingresar manualmente o seleccionar en el mapa
+   - Ejemplo: 9.9281
+
+10. **Longitud***
+    - Coordenada longitud
+    - Se puede ingresar manualmente o seleccionar en el mapa
+    - Ejemplo: -84.0907
+
+**Uso del Mapa Integrado:**
+
+Haga clic sobre el mapa para seleccionar ubicación
+- Las coordenadas se actualizan automáticamente
+- Aparece un marcador rojo en la posición seleccionada
+
+**Relaciones Familiares**
+
+[[imagenes/imagen10.png]]
+
+**Padre/Madre 1**
+- Seleccione el primer padre de la lista
+- Campo opcional
+
+11. **Padre/Madre 2**
+    - Seleccione el segundo padre de la lista
+    - Campo opcional
+
+12. **Cónyuge**
+    - Seleccione la pareja de la lista
+    - Campo opcional
+
+#### 6.1.3 Validaciones
+
+El sistema verifica automáticamente:
+
+✓ Que todos los campos obligatorios estén completos  
+✓ Que la cédula sea única (no duplicada)  
+✓ Que las coordenadas sean válidas  
+✓ Que se haya seleccionado una fotografía
+
+**Ejemplo:**
+
+[[imagenes/imagen11.png]]
+
+#### 6.1.4 Guardar el Registro
+
+[[imagenes/imagen12.png]]
+
+**Botón "Guardar"** (Azul)
+- Valida todos los datos
+- Guarda la persona en el sistema
+- Actualiza el archivo JSON
+- Copia la foto a la carpeta Images
+- Cierra el formulario
+
+**Botón "Cancelar"** (Gris)
+- Descarta todos los cambios
+- Cierra el formulario sin guardar
+
+[[imagenes/imagen13.png]]
 
 ---
 
-## 2. FUNCIONALIDADES
+### 6.2 VISUALIZAR ÁRBOL GENEALÓGICO
 
-### 2.1 AGREGAR PERSONA
-Permite registrar un nuevo miembro en el árbol genealógico.
+Esta función muestra una representación visual del árbol familiar con todas las relaciones.
 
-**Acceso:** Haga clic en el botón **"➕ Agregar Persona"** en el panel lateral.
+#### 6.2.1 Acceso al Árbol
 
-[[imagenes/imagen4.png|Botón Agregar Persona]]
+[[imagenes/imagen1.png]]
 
-**Formulario de Registro:**
-Se abrirá el formulario donde debe ingresar la información personal.
+1. Haga clic en **"🌳 Ver Árbol Familiar"** en el panel lateral
+2. Se abrirá una nueva ventana con el árbol completo
 
-[[imagenes/Imagen5.png|Formulario de Registro Vacio]]
+#### 6.2.2 Componentes del Árbol
 
-**Detalles del llenado:**
-* **Fechas:** Use el selector de fechas (no puede ser posterior a hoy).
-  
-  [[imagenes/Imagen6.png|Selector de Fecha]]
+[[imagenes/imagen14.png]]
 
-* **Fotografía:** Seleccione una imagen del equipo (formatos JPG, PNG, etc.).
-  
-  [[imagenes/Imagen7.png|Selección de Fotografía]]
+El árbol genealógico muestra:
 
-* **Ubicación:** Haga clic en el mapa para capturar las coordenadas automáticamente.
-  
-  [[imagenes/imagen8.png|Selección de Coordenadas en Mapa]]
+**Elementos Visuales**
 
-**Validación y Guardado:**
-El sistema validará que los campos obligatorios estén completos y la cédula sea única.
+[[imagenes/imagen15.png]]
 
-[[imagenes/imagen9.png|Mensaje de Error de Validación]]
+1. **Burbujas circulares**
+   - Fotografía del miembro familiar
+   - Nombre completo debajo
+   - Estado vital (verde = vivo, rojo = fallecido)
 
-Botones de acción:
+2. **Líneas de conexión**
+   - **Líneas grises**: Relación padre-hijo
+   - **Líneas rojas**: Relación conyugal
 
-[[imagenes/imagen10.png|Botones Guardar y Cancelar]]
+[[imagenes/imagen16.png]]
 
-Al finalizar con éxito, verá el mensaje de confirmación:
+3. **Organización por generaciones**
+   - Generación 0 (raíces): Arriba
+   - Generaciones descendientes: Hacia abajo
+   - Parejas: Ubicadas juntas horizontalmente
 
-[[imagenes/imagen11.png|Mensaje de Éxito]]
+#### 6.2.3 Navegación en el Árbol
 
-### 2.2 VISUALIZAR ÁRBOL GENEALÓGICO
-Muestra la representación visual de todas las relaciones.
+**Control de Zoom**
+- **Rueda del mouse**: Zoom in/out
 
-**Acceso:** Haga clic en **"🌳 Ver Árbol Familiar"**.
+**Desplazamiento**
+- **Clic izquierdo + arrastrar**: Mover el árbol
+- **Clic derecho + arrastrar**: Mover el árbol
+- **Clic central + arrastrar**: Mover el árbol
 
-[[imagenes/imagen12.png|Acceso al Árbol]]
+**Selección de Persona**
 
-**Vista del Árbol:**
-Se abrirá una nueva ventana con la jerarquía completa.
+[[imagenes/imagen17.png]]
 
-[[imagenes/imagen13.png|Vista del Árbol Completo]]
+Al hacer clic sobre una burbuja:
 
-**Elementos:**
-* **Burbujas:** Foto y estado vital (Verde=Vivo, Rojo=Fallecido).
-* **Líneas:** Grises para padres-hijos, rojas para cónyuges.
+1. Se abre el panel lateral derecho
 
-[[imagenes/imagen14.png|Detalle de Nodos]]
+2. Muestra información completa:
+   - Fotografía grande
+   - Nombre completo
+   - Cédula
+   - Fecha de nacimiento
+   - Edad
+   - Dirección completa
+   - Coordenadas geográficas
 
-[[imagenes/imagen15.png|Estructura de Generaciones]]
-
-**Panel de Información:**
-Al hacer clic en una burbuja, se despliega el panel lateral con datos completos y parientes.
-
-[[imagenes/imagen16.png|Panel de Detalles de Persona]]
-
-### 2.3 ELIMINAR PERSONA
-Función para eliminar permanentemente a un miembro.
-
-**Acceso:** Botón **"🗑️ Eliminar Persona"**.
-
-[[imagenes/imagen17.png|Acceso Eliminar]]
-
-**Proceso:**
-1. Seleccione a la persona de la lista desplegable.
-
-[[imagenes/imagen18.png|Lista de Selección para Eliminar]]
-
-2. El sistema mostrará una advertencia crítica sobre la eliminación de relaciones.
-
-[[imagenes/imagen19.png|Advertencia de Eliminación]]
-
-### 2.4 MARCAR COMO FALLECIDO
-Registra el fallecimiento de una persona viva.
-
-**Acceso:** Botón **"💀 Marcar Fallecido"**.
-
-[[imagenes/imagen20.png|Botón Marcar Fallecido]]
-
-**Formulario:**
-Seleccione una persona viva e ingrese la fecha de defunción.
-
-[[imagenes/imagen21.png|Formulario de Defunción]]
-
-### 2.5 ESTADÍSTICAS
-Muestra cálculos de distancias geográficas.
-
-**Acceso:** Botón **"📊 Estadísticas"**.
-
-[[imagenes/imagen22.png|Botón Estadísticas]]
-
-**Resultados:**
-Se visualizan los familiares más distantes, más cercanos y el promedio general.
-
-[[imagenes/imagen23.png|Ventana de Estadísticas]]
-
-### 2.6 MAPA INTERACTIVO
-Visualización geográfica detallada.
-
-**Elementos:**
-Fotografías sobre el mapa geográfico.
-
-[[imagenes/imagen24.png|Pines en el Mapa]]
-
-**Distancias:**
-Al hacer clic en una foto, se visualizan las líneas de conexión y distancia en km.
-
-[[imagenes/imagen25.png|Líneas de Distancia]]
+3. **Relaciones familiares:**
+   - Padres
+   - Cónyuges
+   - Hijos
 
 ---
-*Fin del Manual de Usuario - Actualizado: Noviembre 2025*
+
+### 6.3 ELIMINAR PERSONA
+
+Esta función permite eliminar permanentemente a un miembro del árbol genealógico.
+
+⚠️ **ADVERTENCIA**: Esta acción es irreversible
+
+#### 6.3.1 Acceso a la Función
+
+[[imagenes/imagen1.png]]
+
+1. Haga clic en **"🗑️ Eliminar Persona"**
+2. Se abrirá el formulario de eliminación
+
+[[imagenes/imagen18.png]]
+
+#### 6.3.2 Proceso de Eliminación
+
+**Paso 1: Seleccionar Persona**
+
+1. En el menú desplegable, seleccione la persona a eliminar
+2. Las personas se muestran con:
+   - ✓ (viva) o ✝ (fallecida)
+   - Nombre completo
+   - Cédula
+   - Edad
+
+**Paso 2: Revisar Información**
+
+[[imagenes/imagen19.png]]
+
+Una vez seleccionada, se muestra:
+- Nombre completo
+- Cédula
+- Edad
+- Dirección
+- Número de relaciones familiares
+
+**Paso 3: Advertencias del Sistema**
+
+El sistema muestra una advertencia clara:
+
+⚠️ ADVERTENCIA: Esta acción no se puede deshacer.
+
+Al eliminar esta persona también se eliminarán:
+• Todas sus relaciones familiares
+• Referencias en otros miembros del árbol
+
+**Paso 4: Confirmación**
+
+1. Haga clic en "🗑️ Eliminar Persona"
+
+2. Aparece primera confirmación:
+
+¿Está completamente seguro de que desea eliminar a:
+
+👤 [Nombre Completo]  
+🆔 [Cédula]
+
+Esta acción eliminará permanentemente a esta persona y todas sus relaciones.
+
+⚠️ ESTA ACCIÓN NO SE PUEDE DESHACER ⚠️
+
+3. Si confirma, aparece segunda verificación:
+
+¿Realmente desea continuar con la eliminación de [Nombre]?
+
+#### 6.3.3 Resultado de la Eliminación
+
+Si confirma ambas veces:
+- La persona se elimina del sistema
+- Se eliminan todas sus relaciones
+- Se elimina su fotografía de la carpeta Images
+- Se actualiza el archivo JSON
+- Se muestra mensaje de confirmación
+
+---
+
+### 6.4 MARCAR COMO FALLECIDO
+
+Esta función permite registrar el fallecimiento de una persona viva en el sistema.
+
+#### 6.4.1 Acceso a la Función
+
+[[imagenes/imagen20.png]]
+
+1. Haga clic en **"💀 Marcar Fallecido"**
+2. Se abrirá el formulario correspondiente
+
+#### 6.4.2 Formulario de Registro de Defunción
+
+[[imagenes/imagen21.png]]
+
+**Paso 1: Seleccionar Persona Viva**
+
+El menú desplegable muestra solo personas vivas
+
+1. Formato: [Nombre] ([Cédula]) - [Edad] años
+
+**Paso 2: Ingresar Fecha de Defunción**
+
+1. Use el calendario para seleccionar la fecha
+
+2. **Validaciones automáticas:**
+   - No puede ser anterior a la fecha de nacimiento
+   - No puede ser posterior a hoy
+   - Debe ser posterior a la fecha de nacimiento
+
+#### 6.4.3 Guardar el Cambio
+
+1. Haga clic en "Guardar"
+
+2. Aparece confirmación:
+
+¿Está seguro de marcar a [Nombre] como fallecido(a)?
+
+3. Si confirma:
+   - Se actualiza el estado de la persona
+   - Se guarda la fecha de defunción
+   - Se recalcula la edad al momento del fallecimiento
+   - Se actualiza el archivo JSON
+
+#### 6.4.4 Efectos en el Sistema
+
+Después de marcar como fallecido:
+
+**En el Mapa:**
+- La fotografía aparece con opacidad reducida
+- Borde de color gris
+
+**En el Árbol Genealógico:**
+- Burbuja con opacidad reducida
+- Símbolo † junto al nombre
+
+**En Información:**
+- Muestra † seguido de la edad al fallecer
+- Muestra fecha de defunción
+
+---
+
+### 6.5 ESTADÍSTICAS DE DISTANCIAS
+
+Esta función calcula y muestra estadísticas geográficas entre los miembros familiares.
+
+#### 6.5.1 Acceso a las Estadísticas
+
+[[imagenes/imagen22.png]]
+
+1. Haga clic en **"📊 Estadísticas"**
+2. Se abrirá una ventana con los cálculos
+
+#### 6.5.2 Información Mostrada
+
+[[imagenes/imagen23.png]]
+
+La ventana muestra tres secciones principales:
+
+**1. Familiares Más Distantes**
+
+Muestra:
+- Nombre completo de ambas personas
+- Direcciones de cada uno
+- Distancia en kilómetros entre ellos
+- Representación visual con flecha ↕
+
+**2. Familiares Más Cercanos**
+
+Muestra:
+- Nombre completo de ambas personas
+- Direcciones de cada uno
+- Distancia en kilómetros entre ellos
+- Representación visual con flecha ↕
+
+**3. Distancia Promedio**
+
+Muestra:
+- Distancia promedio entre todos los miembros
+- Calculada considerando todas las combinaciones posibles
+
+---
+
+### 6.6 VISUALIZACIÓN EN MAPA
+
+El mapa interactivo es la vista principal de la aplicación.
+
+#### 6.6.1 Características del Mapa
+
+[[imagenes/imagen24.png]]
+
+**Elementos Visuales**
+
+1. **Fotografías Circulares**
+   - Representan a cada miembro familiar
+   - Tamaño dinámico según el zoom
+   - Borde blanco para vivos, gris para fallecidos
+
+2. **Indicadores de Estado**
+   - Opacidad completa: Persona viva
+   - Opacidad 50%: Persona fallecida
+
+**Cálculo de Distancias Interactivo**
+
+[[imagenes/imagen25.png]]
+
+**Cómo usar:**
+
+1. Haga clic sobre una fotografía
+2. Se trazan líneas a todas las demás personas
+3. Cada línea muestra la distancia en km
+4. Haga clic nuevamente para ocultar las líneas
+
+#### 6.6.3 Controles de Navegación
+
+**Zoom**
+- **Rueda del mouse**: Scroll up = zoom in, scroll down = zoom out
+- **Doble clic**: Zoom in centrado en el punto
+
+**Desplazamiento**
+- **Arrastrar**: Clic sostenido + movimiento del mouse
+
+---
+
+## FIN DEL MANUAL DE USUARIO
+
+*Última actualización: Noviembre 2025*
