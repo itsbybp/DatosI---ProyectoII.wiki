@@ -50,7 +50,7 @@ Permite registrar un nuevo miembro en el árbol genealógico.
 **Formulario de Registro:**
 Se abrirá el formulario donde debe ingresar la información personal.
 
-[[imagenes/imagen5.png|Formulario de Registro Vacio]]
+[[imagenes/Imagen5.png|Formulario de Registro Vacio]]
 
 **Detalles del llenado:**
 * **Fechas:** Use el selector de fechas (no puede ser posterior a hoy).
