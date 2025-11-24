@@ -11,13 +11,11 @@
 ## 1. INTERFAZ PRINCIPAL
 
 ### 1.1 Componentes de la Pantalla Principal
-
 [[imagenes/imagen1.png]]
 
 La interfaz principal se divide en dos secciones:
 
 **Panel Lateral Izquierdo (Control)**
-
 [[imagenes/imagen2.png]]
 
 Este panel contiene los botones principales de navegación:
@@ -43,7 +41,7 @@ Este panel contiene los botones principales de navegación:
 
 **Panel Central (Mapa Interactivo)**
 
-[[imagenes/imagen1.png]]
+[[imagenes/imagen3.png]]
 
 El mapa muestra:
 - Fotografías circulares de cada miembro familiar
@@ -69,18 +67,18 @@ El mapa muestra:
 
 ### 6.1 AGREGAR PERSONA
 
+[[imagenes/imagen4.png]]
+
 Esta función permite registrar un nuevo miembro en el árbol genealógico.
 
 #### 6.1.1 Acceso a la Función
-
-[[imagenes/imagen4.png]]
 
 1. En la pantalla principal, haga clic en el botón **"➕ Agregar Persona"**
 2. Se abrirá el formulario de registro
 
 #### 6.1.2 Formulario de Registro
 
-[[imagenes/imagen4.png]]
+[[imagenes/Imagen5.png]]
 
 El formulario contiene las siguientes secciones:
 
@@ -111,18 +109,13 @@ El formulario contiene las siguientes secciones:
 
 6. **Fecha de Nacimiento**
 
-[[imagenes/Imagen5.png]]
-
-- Use el selector de fechas
-- No puede ser posterior a hoy
-
-**Fotografía**
-
 [[imagenes/Imagen6.png]]
 
-[[imagenes/Imagen7.png]]
+   - Use el selector de fechas
+   - No puede ser posterior a hoy
 
-[[imagenes/imagen8.png]]
+**Fotografía**
+[[imagenes/Imagen7.png]]
 
 7. **Foto***
    - Haga clic en "Seleccionar Foto"
@@ -131,8 +124,7 @@ El formulario contiene las siguientes secciones:
    - La foto se guardará en la carpeta "Images"
 
 **Ubicación Geográfica**
-
-[[imagenes/imagen9.png]]
+[[imagenes/imagen8.png]]
 
 8. **Dirección***
    - Ingrese la dirección completa
@@ -156,7 +148,7 @@ Haga clic sobre el mapa para seleccionar ubicación
 
 **Relaciones Familiares**
 
-[[imagenes/imagen10.png]]
+[[imagenes/imagen9.png]]
 
 **Padre/Madre 1**
 - Seleccione el primer padre de la lista
@@ -181,11 +173,11 @@ El sistema verifica automáticamente:
 
 **Ejemplo:**
 
-[[imagenes/imagen11.png]]
+[[imagenes/imagen10.png]]
 
 #### 6.1.4 Guardar el Registro
 
-[[imagenes/imagen12.png]]
+[[imagenes/imagen11.png]]
 
 **Botón "Guardar"** (Azul)
 - Valida todos los datos
@@ -198,7 +190,7 @@ El sistema verifica automáticamente:
 - Descarta todos los cambios
 - Cierra el formulario sin guardar
 
-[[imagenes/imagen13.png]]
+[[imagenes/imagen12.png]]
 
 ---
 
@@ -208,7 +200,7 @@ Esta función muestra una representación visual del árbol familiar con todas l
 
 #### 6.2.1 Acceso al Árbol
 
-[[imagenes/imagen1.png]]
+[[imagenes/imagen13.png]]
 
 1. Haga clic en **"🌳 Ver Árbol Familiar"** en el panel lateral
 2. Se abrirá una nueva ventana con el árbol completo
@@ -229,10 +221,11 @@ El árbol genealógico muestra:
    - Estado vital (verde = vivo, rojo = fallecido)
 
 2. **Líneas de conexión**
-   - **Líneas grises**: Relación padre-hijo
-   - **Líneas rojas**: Relación conyugal
 
 [[imagenes/imagen16.png]]
+
+   - **Líneas grises**: Relación padre-hijo
+   - **Líneas rojas**: Relación conyugal
 
 3. **Organización por generaciones**
    - Generación 0 (raíces): Arriba
@@ -281,14 +274,14 @@ Esta función permite eliminar permanentemente a un miembro del árbol genealóg
 
 #### 6.3.1 Acceso a la Función
 
-[[imagenes/imagen1.png]]
+[[imagenes/imagen18.png]]
 
 1. Haga clic en **"🗑️ Eliminar Persona"**
 2. Se abrirá el formulario de eliminación
 
-[[imagenes/imagen18.png]]
-
 #### 6.3.2 Proceso de Eliminación
+
+[[imagenes/imagen19.png]]
 
 **Paso 1: Seleccionar Persona**
 
@@ -301,7 +294,7 @@ Esta función permite eliminar permanentemente a un miembro del árbol genealóg
 
 **Paso 2: Revisar Información**
 
-[[imagenes/imagen19.png]]
+[[imagenes/imagen20.png]]
 
 Una vez seleccionada, se muestra:
 - Nombre completo
@@ -356,14 +349,14 @@ Esta función permite registrar el fallecimiento de una persona viva en el siste
 
 #### 6.4.1 Acceso a la Función
 
-[[imagenes/imagen20.png]]
+[[imagenes/imagen21.png]]
 
 1. Haga clic en **"💀 Marcar Fallecido"**
 2. Se abrirá el formulario correspondiente
 
 #### 6.4.2 Formulario de Registro de Defunción
 
-[[imagenes/imagen21.png]]
+[[imagenes/imagen22.png]]
 
 **Paso 1: Seleccionar Persona Viva**
 
@@ -418,14 +411,14 @@ Esta función calcula y muestra estadísticas geográficas entre los miembros fa
 
 #### 6.5.1 Acceso a las Estadísticas
 
-[[imagenes/imagen22.png]]
+[[imagenes/imagen23.png]]
 
 1. Haga clic en **"📊 Estadísticas"**
 2. Se abrirá una ventana con los cálculos
 
 #### 6.5.2 Información Mostrada
 
-[[imagenes/imagen23.png]]
+[[imagenes/imagen24.png]]
 
 La ventana muestra tres secciones principales:
 
@@ -459,7 +452,7 @@ El mapa interactivo es la vista principal de la aplicación.
 
 #### 6.6.1 Características del Mapa
 
-[[imagenes/imagen24.png]]
+[[imagenes/imagen25.png]]
 
 **Elementos Visuales**
 
@@ -474,7 +467,7 @@ El mapa interactivo es la vista principal de la aplicación.
 
 **Cálculo de Distancias Interactivo**
 
-[[imagenes/imagen25.png]]
+[[imagenes/imagen26.png]]
 
 **Cómo usar:**
 
