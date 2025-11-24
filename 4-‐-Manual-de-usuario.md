@@ -11,12 +11,12 @@
 
 La interfaz principal se divide en dos secciones: el Panel Lateral Izquierdo y el Panel Central.
 
-![Pantalla Principal Completa](imagenes/imagen1.png)
+[[imagenes/imagen1.png|Pantalla Principal Completa]]
 
 ### 1.1 Panel Lateral Izquierdo (Control)
 Este panel contiene los botones principales de navegación.
 
-![Panel Lateral de Control](imagenes/imagen2.png)
+[[imagenes/imagen2.png|Panel Lateral de Control]]
 
 | Botón | Color | Función |
 | :--- | :--- | :--- |
@@ -31,7 +31,7 @@ También muestra el contador de miembros cargados.
 ### 1.2 Panel Central (Mapa Interactivo)
 El mapa muestra las ubicaciones geográficas y fotografías de cada miembro.
 
-![Vista del Mapa Interactivo](imagenes/imagen3.png)
+[[imagenes/imagen3.png|Vista del Mapa Interactivo]]
 
 * **Visualización:** Fotografías circulares redimensionables con el zoom.
 * **Interacción:** Al hacer clic en una persona, se trazan líneas de distancia hacia los demás.
@@ -45,100 +45,103 @@ Permite registrar un nuevo miembro en el árbol genealógico.
 
 **Acceso:** Haga clic en el botón **"➕ Agregar Persona"** en el panel lateral.
 
-![Botón Agregar Persona](imagenes/imagen4.png)
+[[imagenes/imagen4.png|Botón Agregar Persona]]
 
 **Formulario de Registro:**
 Se abrirá el formulario donde debe ingresar la información personal.
 
-![Formulario de Registro Vacio](imagenes/imagen5.png)
+[[imagenes/imagen5.png|Formulario de Registro Vacio]]
 
 **Detalles del llenado:**
 * **Fechas:** Use el selector de fechas (no puede ser posterior a hoy).
   
-  ![Selector de Fecha](imagenes/imagen6.png)
+  [[imagenes/imagen6.png|Selector de Fecha]]
 
 * **Fotografía:** Seleccione una imagen del equipo (formatos JPG, PNG, etc.).
   
-  ![Selección de Fotografía](imagenes/imagen7.png)
+  [[imagenes/imagen7.png|Selección de Fotografía]]
 
 * **Ubicación:** Haga clic en el mapa para capturar las coordenadas automáticamente.
   
-  ![Selección de Coordenadas en Mapa](imagenes/imagen8.png)
+  [[imagenes/imagen8.png|Selección de Coordenadas en Mapa]]
 
 **Validación y Guardado:**
 El sistema validará que los campos obligatorios estén completos y la cédula sea única.
 
-![Mensaje de Error de Validación](imagenes/imagen9.png)
+[[imagenes/imagen9.png|Mensaje de Error de Validación]]
 
 Botones de acción:
-![Botones Guardar y Cancelar](imagenes/imagen10.png)
+
+[[imagenes/imagen10.png|Botones Guardar y Cancelar]]
 
 Al finalizar con éxito, verá el mensaje de confirmación:
-![Mensaje de Éxito](imagenes/imagen11.png)
+
+[[imagenes/imagen11.png|Mensaje de Éxito]]
 
 ### 2.2 VISUALIZAR ÁRBOL GENEALÓGICO
 Muestra la representación visual de todas las relaciones.
 
 **Acceso:** Haga clic en **"🌳 Ver Árbol Familiar"**.
 
-![Acceso al Árbol](imagenes/imagen12.png)
+[[imagenes/imagen12.png|Acceso al Árbol]]
 
 **Vista del Árbol:**
 Se abrirá una nueva ventana con la jerarquía completa.
 
-![Vista del Árbol Completo](imagenes/imagen13.png)
+[[imagenes/imagen13.png|Vista del Árbol Completo]]
 
 **Elementos:**
 * **Burbujas:** Foto y estado vital (Verde=Vivo, Rojo=Fallecido).
 * **Líneas:** Grises para padres-hijos, rojas para cónyuges.
 
-![Detalle de Nodos](imagenes/imagen14.png)
-![Estructura de Generaciones](imagenes/imagen15.png)
+[[imagenes/imagen14.png|Detalle de Nodos]]
+
+[[imagenes/imagen15.png|Estructura de Generaciones]]
 
 **Panel de Información:**
 Al hacer clic en una burbuja, se despliega el panel lateral con datos completos y parientes.
 
-![Panel de Detalles de Persona](imagenes/imagen16.png)
+[[imagenes/imagen16.png|Panel de Detalles de Persona]]
 
 ### 2.3 ELIMINAR PERSONA
 Función para eliminar permanentemente a un miembro.
 
 **Acceso:** Botón **"🗑️ Eliminar Persona"**.
 
-![Acceso Eliminar](imagenes/imagen17.png)
+[[imagenes/imagen17.png|Acceso Eliminar]]
 
 **Proceso:**
 1. Seleccione a la persona de la lista desplegable.
 
-![Lista de Selección para Eliminar](imagenes/imagen18.png)
+[[imagenes/imagen18.png|Lista de Selección para Eliminar]]
 
 2. El sistema mostrará una advertencia crítica sobre la eliminación de relaciones.
 
-![Advertencia de Eliminación](imagenes/imagen19.png)
+[[imagenes/imagen19.png|Advertencia de Eliminación]]
 
 ### 2.4 MARCAR COMO FALLECIDO
 Registra el fallecimiento de una persona viva.
 
 **Acceso:** Botón **"💀 Marcar Fallecido"**.
 
-![Botón Marcar Fallecido](imagenes/imagen20.png)
+[[imagenes/imagen20.png|Botón Marcar Fallecido]]
 
 **Formulario:**
 Seleccione una persona viva e ingrese la fecha de defunción.
 
-![Formulario de Defunción](imagenes/imagen21.png)
+[[imagenes/imagen21.png|Formulario de Defunción]]
 
 ### 2.5 ESTADÍSTICAS
 Muestra cálculos de distancias geográficas.
 
 **Acceso:** Botón **"📊 Estadísticas"**.
 
-![Botón Estadísticas](imagenes/imagen22.png)
+[[imagenes/imagen22.png|Botón Estadísticas]]
 
 **Resultados:**
 Se visualizan los familiares más distantes, más cercanos y el promedio general.
 
-![Ventana de Estadísticas](imagenes/imagen23.png)
+[[imagenes/imagen23.png|Ventana de Estadísticas]]
 
 ### 2.6 MAPA INTERACTIVO
 Visualización geográfica detallada.
@@ -146,12 +149,12 @@ Visualización geográfica detallada.
 **Elementos:**
 Fotografías sobre el mapa geográfico.
 
-![Pines en el Mapa](imagenes/imagen24.png)
+[[imagenes/imagen24.png|Pines en el Mapa]]
 
 **Distancias:**
 Al hacer clic en una foto, se visualizan las líneas de conexión y distancia en km.
 
-![Líneas de Distancia](imagenes/imagen25.png)
+[[imagenes/imagen25.png|Líneas de Distancia]]
 
 ---
 *Fin del Manual de Usuario - Actualizado: Noviembre 2025*
