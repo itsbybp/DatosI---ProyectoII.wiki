@@ -73,7 +73,7 @@ Esta función permite registrar un nuevo miembro en el árbol genealógico.
 
 #### 6.1.1 Acceso a la Función
 
-[[imagenes/imagen3.png]]
+[[imagenes/imagen4.png]]
 
 1. En la pantalla principal, haga clic en el botón **"➕ Agregar Persona"**
 2. Se abrirá el formulario de registro
@@ -111,16 +111,16 @@ El formulario contiene las siguientes secciones:
 
 6. **Fecha de Nacimiento**
 
-[[imagenes/imagen5.png]]
+[[imagenes/Imagen5.png]]
 
 - Use el selector de fechas
 - No puede ser posterior a hoy
 
 **Fotografía**
 
-[[imagenes/imagen6.png]]
+[[imagenes/Imagen6.png]]
 
-[[imagenes/imagen7.png]]
+[[imagenes/Imagen7.png]]
 
 [[imagenes/imagen8.png]]
 
